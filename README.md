@@ -13,14 +13,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [1021-remove-outermost-parentheses](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [3174-clear-digits](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/3174-clear-digits) |
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [3174-clear-digits](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/3174-clear-digits) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
+## Array
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
