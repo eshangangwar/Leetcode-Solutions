@@ -35,10 +35,27 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0682-baseball-game](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0682-baseball-game) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Queue
 |  |
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/eshangangwar/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
